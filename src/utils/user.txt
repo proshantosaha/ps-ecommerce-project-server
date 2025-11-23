@@ -1,0 +1,13 @@
+ekta user er jonne ki ki dorkr 
+---------------------------------
+user.model.js
+
+user model 
+---------------
+1.user name
+2.email 
+3.password
+4.profileImage
+5.baio
+6.profeesion
+7.role
